@@ -1,0 +1,6 @@
+{
+  "name": "NovaCalc",
+  "description": "A complete, professional, and modern scientific calculator web application featuring an offline precision calculation engine, advanced trigonometry, memory, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
